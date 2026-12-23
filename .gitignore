@@ -1,0 +1,43 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Build output
+.build/
+.swiftpm/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+dist/
+*.dmg
+*.pkg
+*.zip
+*.log
+
+# Kept by the private development environment; never publish these
+test-support/
+test-keys/
+test-keys-encrypted/
+fixtures/imported-sessions.json
+PuTTYMac/.home/
+PuTTYMac/.tmp/
+PuTTYMac/.cache/
+
+# SSH material and signing secrets
+*.ppk
+*.pem
+*.key
+*.p12
+*.pfx
+*.mobileprovision
+id_rsa
+id_rsa.*
+id_ed25519
+id_ed25519.*
+known_hosts
+authorized_keys
+
+# Python
+__pycache__/
+*.pyc
