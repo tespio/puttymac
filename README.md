@@ -7,6 +7,11 @@ The repository contains source code, sample fixtures, tests and synthetic
 screenshots. It does not contain hosts, keys, passphrases, clipboard history or
 other user data.
 
+## Download
+
+Prebuilt release builds are available at
+[GitHub Releases](https://github.com/tespio/puttymac/releases).
+
 ## Features
 
 - Import PuTTY `.reg` session exports without deleting existing hosts.
@@ -67,8 +72,9 @@ Alternatively open `PuTTYMac/Package.swift` in Xcode.
 
 ## Install
 
-Drag `PuTTYMac.app` to `/Applications`, or use a release asset. The DMG/PKG/ZIP
-artifacts are not committed to the repository; attach them to GitHub Releases.
+Drag `PuTTYMac.app` to `/Applications`, or download the latest DMG, PKG or ZIP
+from [GitHub Releases](https://github.com/tespio/puttymac/releases). The
+artifacts are not committed to the repository.
 
 ## Import
 
